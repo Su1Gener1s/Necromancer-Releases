@@ -4,12 +4,12 @@
 
 ## Скачать для Windows x64
 
-Выберите один вариант. Лаунчер скачает актуальную версию игры с GitHub. Для запуска без установки скачайте полный архив.
+Выберите один вариант. Лаунчер сам выберет источник загрузки игры. Для запуска без установки скачайте полный архив.
 
 | Файл | GitHub | Яндекс Диск |
 | --- | --- | --- |
 | Лаунчер 1.0.5 · EXE · 10,8 МБ | [Скачать EXE](https://github.com/Su1Gener1s/Necromancer-Releases/releases/download/alfa-1.0/NecromancerSetup.exe) | [Скачать EXE](https://disk.yandex.ru/d/bi9daoTULEt-kw) |
-| Игра Alfa 1.0 · сборка 53 · ZIP · 2,07 ГБ | [Скачать ZIP](https://github.com/Su1Gener1s/Necromancer-Releases/releases/download/alfa-1.0/Necromancer-Alfa-1.0-53-Win64.zip) | — |
+| Игра Alfa 1.0 · сборка 53 · ZIP · 2,07 ГБ | [Скачать ZIP](https://github.com/Su1Gener1s/Necromancer-Releases/releases/download/alfa-1.0/Necromancer-Alfa-1.0-53-Win64.zip) | [Скачать ZIP](https://disk.yandex.ru/d/VYshRZ0ex_z_cg) |
 
 На Яндекс Диске нажмите «Скачать». Входить в аккаунт не требуется.
 
