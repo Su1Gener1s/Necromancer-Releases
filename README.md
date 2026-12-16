@@ -8,10 +8,10 @@
 
 | Файл | GitHub | Яндекс Диск |
 | --- | --- | --- |
-| Лаунчер · EXE · 10,8 МБ | [Скачать 1.0.5](https://github.com/Su1Gener1s/Necromancer-Releases/releases/download/alfa-1.0/NecromancerSetup.exe) | [Скачать 1.0.4](https://disk.yandex.ru/d/7lEXF7a378w1Mw) |
+| Лаунчер 1.0.5 · EXE · 10,8 МБ | [Скачать EXE](https://github.com/Su1Gener1s/Necromancer-Releases/releases/download/alfa-1.0/NecromancerSetup.exe) | [Скачать EXE](https://disk.yandex.ru/d/bi9daoTULEt-kw) |
 | Игра Alfa 1.0 · ZIP · 2,07 ГБ | [Скачать ZIP](https://github.com/Su1Gener1s/Necromancer-Releases/releases/download/alfa-1.0/Necromancer-Alfa-1.0-Win64.zip) | [Скачать ZIP](https://disk.yandex.ru/d/75BsvrSxPz4dBQ) |
 
-На Яндекс Диске нажмите «Скачать». Если скачали оттуда установщик, подтвердите обновление лаунчера до 1.0.5 перед выбором папки.
+На Яндекс Диске нажмите «Скачать». Входить в аккаунт не требуется.
 
 ## Как начать
 
